@@ -1,9 +1,9 @@
 import os
 
 ENTRY = (
-    "Mum's beef rendang tastes like home when you simmer it low until "
-    "the coconut milk splits and the oil fries the spices dark and "
-    "glossy; Dad then 'just tastes' it four times before dinner."
+    "Mum's beef rendang: simmer low till the coconut oil splits and "
+    "fries the chilli paste dark and glossy around tender shreds "
+    "\u2014 then guard the pot, because Dad's 'one taste' needs hot rice."
 )
 
 
